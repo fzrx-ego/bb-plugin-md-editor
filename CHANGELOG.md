@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.11
+
+- Load Mermaid through a named local module so BB 0.51 generates valid chunk filenames. Lazy loading and Windows file paths remain supported.
+- Verify generated app metadata and relative JavaScript imports with `npm run test:artifacts` after `bb plugin build .`.
+
 ## 0.1.9 — 2026-11-13
 
 - Keep the scroll position when switching between chats.
