@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.12 (fork) - 2026-12-02
+
+- Base the fork on upstream main 15a5fdc, including release 0.1.10, Windows fixes, the agentSkill setting, and CI.
+- Keep Mermaid lazy-loaded through a local entry so BB 0.51 emits valid chunk names; validate built artifacts on BB 0.51.0 and 0.50.1.
+
 ## 0.1.10 — 2026-11-29
 
 - Resolve Windows drive and UNC paths across file links, directory trees, and image previews, including remote Windows hosts on POSIX servers ([#3](https://github.com/VKirill/bb-plugin-md-editor/pull/3), thanks @fzrx-ego).
